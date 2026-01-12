@@ -1,0 +1,8 @@
+flask
+google-generativeai
+requests
+python-dotenv
+elevenlabs
+gunicorn
+flask-cors
+datetime
